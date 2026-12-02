@@ -150,9 +150,11 @@ h1 span { color: var(--forest); }
 .info-section li::marker { color: var(--forest); }
 .topic-list { display: flex; flex-wrap: wrap; gap: 7px; }
 .topic-list span { padding: 6px 9px; border: 1px solid var(--line); background: var(--paper); color: var(--body); font-family: var(--mono); font-size: .875rem; line-height: 1.5; }
-.resource-list { list-style: none; padding: 0 !important; }
-.resource-list li { margin-bottom: 14px; padding-left: 0 !important; }
-.resource-list a { color: var(--forest); font-size: 1.05rem; font-weight: 600; line-height: 1.55; text-decoration: underline; text-decoration-color: #B9C9BD; text-underline-offset: 3px; }
+.resources-section { grid-column: 1 / -1; }
+.resource-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; list-style: none; padding: 0 !important; }
+.resource-list li { min-width: 0; margin-bottom: 0; padding: 12px 14px; border: 1px solid var(--line); background: var(--paper); transition: border-color .16s ease, background .16s ease; }
+.resource-list li:hover, .resource-list li:focus-within { border-color: #C9D5CC; background: #FBFDFB; }
+.resource-list a { display: block; overflow-wrap: anywhere; color: var(--forest); font-size: 1.05rem; font-weight: 600; line-height: 1.55; text-decoration: underline; text-decoration-color: #B9C9BD; text-underline-offset: 3px; }
 .resource-list a span { color: var(--amber); }
 .resource-list .resource-type { display: inline-block; margin-right: 5px; padding: 3px 6px; border: 1px solid #D9E1DA; background: var(--sage); color: var(--forest); font-family: var(--mono); font-size: .875rem; font-weight: 600; line-height: 1.35; text-decoration: none; text-underline-offset: 0; vertical-align: 1px; }
 .resource-list .resource-type-video { border-color: #E8D6C1; background: #FBF3E9; color: var(--amber); }
@@ -227,6 +229,7 @@ code { font-family: var(--mono); font-size: .94em; }
   .week-card { grid-template-columns: 75px minmax(0, 1fr); }
   .week-content { padding: 2rem 1.5rem; }
   .week-grid { column-gap: 17px; }
+  .resource-list { grid-template-columns: 1fr; }
   .repo-layout { grid-template-columns: 1.1fr .9fr; }
 }
 

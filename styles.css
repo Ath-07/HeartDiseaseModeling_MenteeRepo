@@ -99,6 +99,9 @@ h1 span { color: var(--forest); }
 .fact-icon { width: 29px; height: 29px; display: grid; flex: 0 0 29px; place-items: center; border: 1px solid var(--line); color: var(--forest); font-size: 14px; }
 .fact small { display: block; margin-bottom: 3px; color: var(--muted); font-size: .8125rem; font-weight: 700; letter-spacing: .12em; }
 .fact strong { display: block; color: var(--body); font-size: .875rem; font-weight: 600; line-height: 1.45; }
+.fact-links { display: flex; flex-wrap: wrap; gap: 5px 10px; margin-top: 3px; }
+.fact-links a { color: var(--forest); font-size: .8125rem; font-weight: 700; line-height: 1.35; text-decoration: underline; text-decoration-color: #B9C9BD; text-underline-offset: 3px; }
+.fact-links a:hover { text-decoration-color: var(--forest); }
 
 .roadmap-section { padding-top: 75px; }
 .section-heading, .repo-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
